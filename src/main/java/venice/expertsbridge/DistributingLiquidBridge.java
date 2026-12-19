@@ -31,7 +31,7 @@ public class DistributingLiquidBridge extends LiquidBridge {
         private int lastInputPos;
 
         public DistributingLiquidBridgeBuild(){
-            super(DistributingLiquidBridge.this);
+            super();
             lastInputPos = -1;
         }
 
