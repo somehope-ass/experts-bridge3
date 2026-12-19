@@ -44,7 +44,7 @@ public class DistributingItemBridge extends BufferedItemBridge {
         private final int[] lastInputByItem;
 
         public DistributingItemBridgeBuild(){
-            super(DistributingItemBridge.this);
+            super();
             int count = Vars.content.items().size;
             outputCycles = new int[count];
             lastInputByItem = new int[count];
