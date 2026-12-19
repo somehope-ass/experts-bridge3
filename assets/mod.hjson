@@ -1,8 +1,0 @@
-displayName: "Expert's Bridge"
-name: experts-bridge
-author: venice
-main: "venice.expertsbridge.ExpertBridgeMod"
-description: "Adds conveyor and liquid bridges that distribute items and liquids to adjacent blocks like routers."
-version: 1.0.0
-minGameVersion: 160
-java: true
