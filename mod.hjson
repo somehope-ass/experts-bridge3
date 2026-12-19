@@ -1,23 +1,8 @@
-#the mod name as displayed in-game
-displayName: "Java Mod Template"
-
-#the internal name of your mod
-name: "example-java-mod"
-
-#your name
-author: "You"
-
-#the fully qualified main class of the mod
-main: "example.ExampleJavaMod"
-
-#the mod description as seen in the mod dialog
-description: "A Mindustry Java mod template."
-
-#the mod version
+displayName: "Expert's Bridge"
+name: experts-bridge
+author: venice
+main: "venice.expertsbridge.ExpertBridgeMod"
+description: "Adds conveyor and liquid bridges that distribute items and liquids to adjacent blocks like routers."
 version: 1.0.0
-
-#the minimum game build required to run this mod
-minGameVersion: 160.3
-
-#this is a java mod
+minGameVersion: 160
 java: true
